@@ -1,0 +1,11 @@
+INSTALLATION INSTRUCTIONS FOR HITS TimeLogV1.0
+
+NOTE: PHP 8.1+ REQUIRED!!!
+
+1. Create a new database, user, set password and grant all permissions and upload the SQL inside the HITS TimeLogV1.0 SQL folder via your phpmyadmin. 
+
+2. Edit the config.php and replace it with your database credentials and website address. 
+
+3. Authorization code for any staff to signup is www.haqueitsolution.com and this can be changed by visiting your phpmyadmin, admin table and edit the authorization_code field and input whatever you want.
+
+Admin login like every other staff - default Admin staff code is www.haqueitsolution.com and password is password
